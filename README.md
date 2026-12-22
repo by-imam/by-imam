@@ -5,13 +5,13 @@
 Saya membangun aplikasi yang dipakai orang beneran — dari aplikasi pemesanan
 untuk kedai UMKM, sistem microservices, sampai pengalaman 3D di web dan mobile.
 
-[![Lihat portofolio](https://img.shields.io/badge/%E2%96%B6%20Lihat%20Portofolio-d9a441?style=for-the-badge&logoColor=17110d)](https://github.com/muhammadimam2802205-crypto/portofolio)
+[![Lihat portofolio](https://img.shields.io/badge/%E2%96%B6%20Lihat%20Portofolio-d9a441?style=for-the-badge&logoColor=17110d)](https://github.com/by-imam/portofolio)
 
 </div>
 
 ## Sedang saya bangun
 
-**[Kedai Ummi](https://github.com/muhammadimam2802205-crypto/warung-ummi)** —
+**[Kedai Ummi](https://github.com/by-imam/warung-ummi)** —
 aplikasi pemesanan makanan untuk UMKM berbasis Flutter, dengan peran pelanggan
 dan admin, mode tamu, dan fitur racik pesanan 3D (model Blender, dirender
 dengan Three.js). Menu dan harga mengikuti papan menu asli kedainya.
@@ -26,11 +26,11 @@ dengan Three.js). Menu dan harga mengikuti papan menu asli kedainya.
 
 | Proyek | Tentang | Teknologi |
 |---|---|---|
-| [warung-ummi](https://github.com/muhammadimam2802205-crypto/warung-ummi) | Aplikasi pemesanan Kedai Ummi: pelanggan, admin, racik 3D | Flutter · Dart · Three.js · Blender |
-| [microservice](https://github.com/muhammadimam2802205-crypto/microservice) | E-commerce microservices di belakang satu API Gateway, lengkap dengan observability | Node.js · Express · Laravel · React · Docker |
-| [portofolio](https://github.com/muhammadimam2802205-crypto/portofolio) | Situs portofolio pribadi berisi proyek-proyek di atas | React · Vite · Tailwind CSS |
-| [Perpustakaan](https://github.com/muhammadimam2802205-crypto/Perpustakaan) | Sistem informasi perpustakaan | Laravel · Blade |
-| [toko_online](https://github.com/muhammadimam2802205-crypto/toko_online) | Aplikasi toko online | Laravel · Blade |
+| [warung-ummi](https://github.com/by-imam/warung-ummi) | Aplikasi pemesanan Kedai Ummi: pelanggan, admin, racik 3D | Flutter · Dart · Three.js · Blender |
+| [microservice](https://github.com/by-imam/microservice) | E-commerce microservices di belakang satu API Gateway, lengkap dengan observability | Node.js · Express · Laravel · React · Docker |
+| [portofolio](https://github.com/by-imam/portofolio) | Situs portofolio pribadi berisi proyek-proyek di atas | React · Vite · Tailwind CSS |
+| [Perpustakaan](https://github.com/by-imam/Perpustakaan) | Sistem informasi perpustakaan | Laravel · Blade |
+| [toko_online](https://github.com/by-imam/toko_online) | Aplikasi toko online | Laravel · Blade |
 
 ## Teknologi yang saya pakai
 
