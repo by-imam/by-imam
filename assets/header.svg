@@ -76,8 +76,8 @@
   </g>
 
   <rect x="72" y="70" width="54" height="3" fill="url(#gold)"/>
-  <text x="72" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="6" fill="#d9a441">DESTNY</text>
-  <text x="70" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="600" fill="#f5ead6">Muhammad Imam Al Ma&#8217;ruf</text>
+  <text x="72" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="6" fill="#d9a441">BY-IMAM</text>
+  <text x="70" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="600" fill="#f5ead6">Muhammad Imam</text>
   <text x="72" y="236" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#cbb99d">Mobile &#183; Web &#183; Microservices &#183; 3D</text>
   <rect x="72" y="268" width="640" height="1" fill="#d9a441" opacity="0.35"/>
 </svg>
