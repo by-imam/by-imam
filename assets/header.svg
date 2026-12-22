@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Muhammad Imam Al Ma'ruf — Mobile, Web, Microservices, 3D">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#17110d"/>
+      <stop offset="0.55" stop-color="#241a12"/>
+      <stop offset="1" stop-color="#120d0a"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8a5a2b"/>
+      <stop offset="0.5" stop-color="#d9a441"/>
+      <stop offset="1" stop-color="#f0d48a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#d9a441" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#d9a441" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="frame"><rect width="1200" height="340"/></clipPath>
+  </defs>
+
+  <rect width="1200" height="340" fill="url(#bg)"/>
+  <g clip-path="url(#frame)">
+    <circle cx="980" cy="170" r="240" fill="url(#glow)"/>
+    <circle cx="90" cy="330" r="180" fill="#b3542e" opacity="0.07"/>
+
+    <!-- partikel melayang -->
+    <g fill="#f0d48a">
+      <circle cx="820" cy="250" r="3" opacity="0.7">
+        <animate attributeName="cy" values="250;215;250" dur="7s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.7;0.2;0.7" dur="7s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1120" cy="90" r="2.5" opacity="0.6">
+        <animate attributeName="cy" values="90;60;90" dur="6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.6;0.15;0.6" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="760" cy="80" r="2" opacity="0.5">
+        <animate attributeName="cy" values="80;110;80" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="1085" cy="285" r="3.5" opacity="0.5">
+        <animate attributeName="cy" values="285;250;285" dur="9s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0.15;0.5" dur="9s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="640" cy="290" r="2" opacity="0.4">
+        <animate attributeName="cy" values="290;262;290" dur="7.5s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- cincin orbit -->
+    <g transform="rotate(-18 980 170)">
+      <ellipse cx="980" cy="170" rx="165" ry="46" fill="none" stroke="#d9a441" stroke-width="1.5" stroke-dasharray="4 7" opacity="0.55">
+        <animate attributeName="stroke-dashoffset" values="0;-110" dur="10s" repeatCount="indefinite"/>
+      </ellipse>
+    </g>
+    <circle r="5" fill="#f0d48a">
+      <animateMotion dur="10s" repeatCount="indefinite"
+        path="M 815,170 a165,46 -18 1,0 330,0 a165,46 -18 1,0 -330,0"/>
+    </circle>
+
+    <!-- kubus isometrik melayang -->
+    <g>
+      <animateTransform attributeName="transform" type="translate"
+        values="0,0; 0,-14; 0,0" dur="5s" repeatCount="indefinite"/>
+      <polygon points="980,72 1058,117 980,162 902,117" fill="#d9a441" fill-opacity="0.20" stroke="url(#gold)" stroke-width="2"/>
+      <polygon points="902,117 980,162 980,252 902,207" fill="#d9a441" fill-opacity="0.08" stroke="url(#gold)" stroke-width="2"/>
+      <polygon points="980,162 1058,117 1058,207 980,252" fill="#d9a441" fill-opacity="0.14" stroke="url(#gold)" stroke-width="2"/>
+      <circle cx="980" cy="162" r="4" fill="#f0d48a"/>
+    </g>
+    <ellipse cx="980" cy="292" rx="86" ry="12" fill="#000000" opacity="0.35">
+      <animate attributeName="rx" values="86;70;86" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.35;0.22;0.35" dur="5s" repeatCount="indefinite"/>
+    </ellipse>
+
+    <!-- sapuan cahaya -->
+    <rect x="-260" y="0" width="170" height="340" fill="#f0d48a" opacity="0.05" transform="skewX(-18)">
+      <animate attributeName="x" values="-260;1350;1350" keyTimes="0;0.45;1" dur="9s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <rect x="72" y="70" width="54" height="3" fill="url(#gold)"/>
+  <text x="72" y="122" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="6" fill="#d9a441">DESTNY</text>
+  <text x="70" y="186" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="600" fill="#f5ead6">Muhammad Imam Al Ma&#8217;ruf</text>
+  <text x="72" y="236" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="2" fill="#cbb99d">Mobile &#183; Web &#183; Microservices &#183; 3D</text>
+  <rect x="72" y="268" width="640" height="1" fill="#d9a441" opacity="0.35"/>
+</svg>
