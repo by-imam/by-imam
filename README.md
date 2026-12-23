@@ -4,6 +4,10 @@
 
 <img src="./assets/roles.svg" alt="Flutter Developer · Microservices Builder · 3D with Blender + Three.js" width="72%" />
 
+<a href="./assets/animasi-karakter-hd.mp4"><img src="./assets/animasi-karakter.webp" alt="Animasi karakter 3D Muhammad Imam dibuat di Blender — klik untuk versi HD" width="88%" /></a>
+
+<sub>Karakter 3D saya, dimodelkan dan dianimasikan di Blender · klik animasinya untuk versi HD 1080p</sub>
+
 Saya membangun aplikasi yang dipakai orang beneran — dari aplikasi pemesanan
 untuk kedai UMKM, sistem microservices, sampai pengalaman 3D di web dan mobile.
 
