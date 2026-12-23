@@ -1,38 +1,38 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-label="Statistik GitHub Muhammad Imam">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#1d150f"/><stop offset="1" stop-color="#120d0a"/>
+      <stop offset="0" stop-color="#26040e"/><stop offset="1" stop-color="#100206"/>
     </linearGradient>
   </defs>
-  <rect width="1200" height="370" rx="18" fill="url(#bg)" stroke="#d9a441" stroke-opacity="0.35"/>
+  <rect width="1200" height="370" rx="18" fill="url(#bg)" stroke="#e8b45a" stroke-opacity="0.35"/>
   <text x="56" y="72" font-family="Georgia, serif" font-size="30" fill="#f5ead6">GitHub dalam angka</text>
-  <rect x="56" y="88" width="54" height="3" fill="#d9a441"/>
-  <text x="56" y="168" font-family="Georgia, serif" font-size="64" font-weight="600" fill="#d9a441">16</text>
+  <rect x="56" y="88" width="54" height="3" fill="#e8b45a"/>
+  <text x="56" y="168" font-family="Georgia, serif" font-size="64" font-weight="600" fill="#e8b45a">16</text>
   <text x="56" y="200" font-family="Arial" font-size="19" fill="#cbb99d">repo publik</text>
-  <text x="250" y="168" font-family="Georgia, serif" font-size="64" font-weight="600" fill="#d9a441">5</text>
+  <text x="250" y="168" font-family="Georgia, serif" font-size="64" font-weight="600" fill="#e8b45a">5</text>
   <text x="250" y="200" font-family="Arial" font-size="19" fill="#cbb99d">proyek pilihan</text>
-  <text x="470" y="168" font-family="Georgia, serif" font-size="64" font-weight="600" fill="#d9a441">12</text>
+  <text x="470" y="168" font-family="Georgia, serif" font-size="64" font-weight="600" fill="#e8b45a">12</text>
   <text x="470" y="200" font-family="Arial" font-size="19" fill="#cbb99d">teknologi dipakai</text>
   <text x="56" y="272" font-family="Arial" font-size="20" fill="#f5ead6">Fokus: aplikasi mobile, web,</text>
   <text x="56" y="302" font-family="Arial" font-size="20" fill="#f5ead6">microservices, dan 3D.</text>
   <text x="905" y="72" text-anchor="middle" font-family="Georgia, serif" font-size="24" fill="#f5ead6">Bahasa per repo</text>
-  <circle cx="905" cy="185" r="78" fill="none" stroke="#d9a441" stroke-width="34" stroke-dasharray="127.7 362.4" stroke-dashoffset="122.5"/>
-  <circle cx="905" cy="185" r="78" fill="none" stroke="#b3542e" stroke-width="34" stroke-dasharray="95.0 395.1" stroke-dashoffset="-8.2"/>
-  <circle cx="905" cy="185" r="78" fill="none" stroke="#c94f38" stroke-width="34" stroke-dasharray="95.0 395.1" stroke-dashoffset="-106.2"/>
-  <circle cx="905" cy="185" r="78" fill="none" stroke="#4a90a4" stroke-width="34" stroke-dasharray="29.7 460.4" stroke-dashoffset="-204.2"/>
+  <circle cx="905" cy="185" r="78" fill="none" stroke="#e8b45a" stroke-width="34" stroke-dasharray="127.7 362.4" stroke-dashoffset="122.5"/>
+  <circle cx="905" cy="185" r="78" fill="none" stroke="#5c0017" stroke-width="34" stroke-dasharray="95.0 395.1" stroke-dashoffset="-8.2"/>
+  <circle cx="905" cy="185" r="78" fill="none" stroke="#800020" stroke-width="34" stroke-dasharray="95.0 395.1" stroke-dashoffset="-106.2"/>
+  <circle cx="905" cy="185" r="78" fill="none" stroke="#4a0013" stroke-width="34" stroke-dasharray="29.7 460.4" stroke-dashoffset="-204.2"/>
   <circle cx="905" cy="185" r="78" fill="none" stroke="#6b5a44" stroke-width="34" stroke-dasharray="127.7 362.4" stroke-dashoffset="-236.9"/>
   <text x="905" y="181" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="600" fill="#f5ead6">15</text>
   <text x="905" y="211" text-anchor="middle" font-family="Arial" font-size="16" fill="#cbb99d">repo</text>
-  <rect x="1015" y="94" width="16" height="16" rx="3" fill="#d9a441"/>
+  <rect x="1015" y="94" width="16" height="16" rx="3" fill="#e8b45a"/>
   <text x="1042" y="108" font-family="Arial" font-size="20" fill="#f5ead6">JavaScript</text>
   <text x="1160" y="108" text-anchor="end" font-family="Arial" font-size="20" fill="#cbb99d">27%</text>
-  <rect x="1015" y="134" width="16" height="16" rx="3" fill="#b3542e"/>
+  <rect x="1015" y="134" width="16" height="16" rx="3" fill="#5c0017"/>
   <text x="1042" y="148" font-family="Arial" font-size="20" fill="#f5ead6">PHP</text>
   <text x="1160" y="148" text-anchor="end" font-family="Arial" font-size="20" fill="#cbb99d">20%</text>
-  <rect x="1015" y="174" width="16" height="16" rx="3" fill="#c94f38"/>
+  <rect x="1015" y="174" width="16" height="16" rx="3" fill="#800020"/>
   <text x="1042" y="188" font-family="Arial" font-size="20" fill="#f5ead6">Blade</text>
   <text x="1160" y="188" text-anchor="end" font-family="Arial" font-size="20" fill="#cbb99d">20%</text>
-  <rect x="1015" y="214" width="16" height="16" rx="3" fill="#4a90a4"/>
+  <rect x="1015" y="214" width="16" height="16" rx="3" fill="#4a0013"/>
   <text x="1042" y="228" font-family="Arial" font-size="20" fill="#f5ead6">Dart</text>
   <text x="1160" y="228" text-anchor="end" font-family="Arial" font-size="20" fill="#cbb99d">7%</text>
   <rect x="1015" y="254" width="16" height="16" rx="3" fill="#6b5a44"/>
