@@ -1,6 +1,6 @@
 <div align="center">
 
-<a><img src="./assets/header-barong.webp" alt="Muhammad Imam — Mobile, Web, Microservices, 3D" width="100%" /></a>
+<picture><img src="./assets/header-barong.webp" alt="Muhammad Imam — Mobile, Web, Microservices, 3D" width="100%" /></picture>
 
 <img src="./assets/roles.svg" alt="Flutter Developer · Microservices Builder · 3D with Blender + Three.js" width="72%" />
 
