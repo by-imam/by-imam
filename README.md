@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="./assets/header-anime-katana-hd.mp4"><img src="./assets/header-anime-katana.webp" alt="Muhammad Imam — Mobile, Web, Microservices, 3D" width="100%" /></a>
+<img src="./assets/header-barong.webp" alt="Muhammad Imam — Mobile, Web, Microservices, 3D" width="100%" />
 
 <img src="./assets/roles.svg" alt="Flutter Developer · Microservices Builder · 3D with Blender + Three.js" width="72%" />
 
@@ -8,8 +8,8 @@
 Saya membangun aplikasi yang dipakai orang beneran — dari aplikasi pemesanan
 untuk kedai UMKM, sistem microservices, sampai pengalaman 3D di web dan mobile.
 
-[![GitHub](https://img.shields.io/badge/GitHub-by--imam-17110d?style=for-the-badge&logo=github&logoColor=f0d48a)](https://github.com/by-imam)
-[![Portofolio](https://img.shields.io/badge/Portofolio-Lihat%20Proyek-d9a441?style=for-the-badge&logoColor=17110d)](https://github.com/by-imam/portofolio)
+[![GitHub](https://img.shields.io/badge/GitHub-by--imam-100206?style=for-the-badge&logo=github&logoColor=e8b45a)](https://github.com/by-imam)
+[![Portofolio](https://img.shields.io/badge/Portofolio-Lihat%20Proyek-800020?style=for-the-badge&logoColor=f5ead6)](https://github.com/by-imam/portofolio)
 
 </div>
 
@@ -96,18 +96,18 @@ Sistem informasi perpustakaan dan aplikasi toko online berbasis Laravel.
 
 <img src="https://skillicons.dev/icons?i=flutter,dart,laravel,php,nodejs,express,react,vite,threejs,blender,docker,git,github,vscode&theme=dark&perline=7" alt="Tech stack Muhammad Imam" />
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=threedotjs&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-E87D0D?style=flat-square&logo=blender&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-26040e?style=flat-square&logo=flutter&logoColor=e8b45a)
+![Dart](https://img.shields.io/badge/Dart-26040e?style=flat-square&logo=dart&logoColor=e8b45a)
+![Laravel](https://img.shields.io/badge/Laravel-26040e?style=flat-square&logo=laravel&logoColor=e8b45a)
+![PHP](https://img.shields.io/badge/PHP-26040e?style=flat-square&logo=php&logoColor=e8b45a)
+![Node.js](https://img.shields.io/badge/Node.js-26040e?style=flat-square&logo=nodedotjs&logoColor=e8b45a)
+![Express](https://img.shields.io/badge/Express-26040e?style=flat-square&logo=express&logoColor=e8b45a)
+![React](https://img.shields.io/badge/React-26040e?style=flat-square&logo=react&logoColor=e8b45a)
+![Vite](https://img.shields.io/badge/Vite-26040e?style=flat-square&logo=vite&logoColor=e8b45a)
+![Three.js](https://img.shields.io/badge/Three.js-26040e?style=flat-square&logo=threedotjs&logoColor=e8b45a)
+![Blender](https://img.shields.io/badge/Blender-26040e?style=flat-square&logo=blender&logoColor=e8b45a)
+![Docker](https://img.shields.io/badge/Docker-26040e?style=flat-square&logo=docker&logoColor=e8b45a)
+![Git](https://img.shields.io/badge/Git-26040e?style=flat-square&logo=git&logoColor=e8b45a)
 
 </div>
 
